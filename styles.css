@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0; 
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0 , 0.1);
+    width: 60%;
+    max-width: 800px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+.menu, .order-summary, #final-billing-summary {
+    margin-top: 20px;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    align-items: center;
+}
+button{
+    padding: 5px 10;
+    cursor: pointer;
+    background-color: aquamarine;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+}
+button:hover{
+    background-color: aqua;
+}
+input[type="number"]{
+    width: 50px;
+    padding: 5px;
+    margin-left: 10px;
+}
+hr{
+    margin: 20px 0;
+}
+#order-list li,#final-billing-summary li{
+
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}

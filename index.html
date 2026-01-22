@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationary Billing System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stationary Billing System</h1>
+        
+        <div class="Menu">
+            <h2>Menu</h2>
+
+                <ul>
+                    <li>
+                        <span>Pens</span><t>
+                            <span>Rs.10</span>
+                            <input type="number" id="Pens-quantity" value="0" min="0">
+
+                            <button onclick="addItem('Pens', 10, document.getElementById('Pens-quantity').value)">Add</button>
+
+                    </li>
+                    <li>
+                        <span>NoteBooks</span><t>
+                            <span>Rs.50</span>
+                            <input type="number" id="NoteBooks" value="0" min="0">
+
+                            <button onclick="addItem('NoteBooks', 50, document.getElementById('NoteBooks').value)">Add</button>
+
+                    </li>
+                    <li>
+                        <span>Markers</span><t>
+                            <span>Rs.75</span>
+                            <input type="number" id="Markers-quantity" value="0" min="0">
+
+                            <button onclick="addItem('Markers', 75, document.getElementById('Markers-quantity').value)">Add</button>
+
+                    </li>
+                    <li>
+                        <span>Folders</span><t>
+
+                            <span>Rs.50</span>
+                            <input type="number" id="Folders-quantity" value="0" min="0">
+
+                            <button onclick="addItem('Folders', 50, document.getElementById('Folders-quantity').value)">Add</button>
+
+
+                    </li>
+            </ul>
+    </div>
+
+    <div class="order-summary">
+        <h2>Order Summary</h2>
+        <ul id="order-list"></ul>
+        <hr>
+        <p>Total:Rs. <span id="total-price">0</span></p>
+        <button onclick="generateBill()">Generate Bill</button>
+    </div>
+
+    <div id="final-billing-summary" style="display: none;">
+        <h2>Final Billing Summary</h2>
+        <ul id="final-billing-list"></ul>
+        <hr>
+        <p>Total: Rs. <span id="final-total-price">0</span></p>
+        <button onclick="clearOrder()">Clear Order</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
